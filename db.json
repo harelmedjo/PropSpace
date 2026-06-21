@@ -1,0 +1,27 @@
+{
+  "users": [
+    {
+      "_id": "edc1450b-f166-4cf1-8e26-d8fee7a4e9c4",
+      "username": "user_a",
+      "email": "a@propspace.com",
+      "password": "$2a$10$k0eSrtWREXIOt9lhP.ikiud/tUrnCP/x/IJMj1QVW1m1aDowKAdl6",
+      "name": "User A Modified Name",
+      "phone": "+1-555-0199",
+      "avatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde",
+      "createdAt": "2026-06-21T01:55:08.113Z",
+      "updatedAt": "2026-06-21T01:55:08.984Z"
+    },
+    {
+      "_id": "ef80b83c-5c5f-4d2c-a361-ecbe3b258848",
+      "username": "user_b",
+      "email": "b@propspace.com",
+      "password": "$2a$10$XB3m6hkoKFK4gqWj7GuKh.3dGtQnUrYKg9Msk.aX4pUrTKUjluXfu",
+      "name": "user_b",
+      "phone": "",
+      "avatar": "",
+      "createdAt": "2026-06-21T01:55:08.292Z",
+      "updatedAt": "2026-06-21T01:55:08.292Z"
+    }
+  ],
+  "properties": []
+}
