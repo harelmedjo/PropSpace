@@ -63,14 +63,10 @@ export const PropertyDetail = ({ propertyId, setPath }) => {
   
   const mainImage = imageUrls && imageUrls.length > 0 
     ? imageUrls[0] 
-    : 'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1200&q=80';
+    : 'https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80';
 
   const formatPrice = (amount) => {
-    return new Intl.NumberFormat('en-US', {
-      style: 'currency',
-      currency: 'USD',
-      maximumFractionDigits: 0
-    }).format(amount);
+    return `${Number(amount).toLocaleString('fr-FR', { maximumFractionDigits: 0 })} FCFA`;
   };
 
   const formatDate = (isoString) => {

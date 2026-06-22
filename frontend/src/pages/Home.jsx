@@ -71,7 +71,7 @@ export const Home = ({ setPath, setSelectedPropertyId }) => {
     <div className="animate-fade-in" style={{ display: 'flex', flexDirection: 'column', gap: '40px', paddingBottom: '80px' }}>
       {/* Premium Hero Header Section */}
       <header style={{
-        background: 'linear-gradient(rgba(8, 11, 17, 0.4), rgba(8, 11, 17, 0.95)), url("https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1600&q=80")',
+        background: 'linear-gradient(rgba(4, 28, 38, 0.45), rgba(4, 28, 38, 0.95)), url("https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1600&q=80")',
         backgroundSize: 'cover',
         backgroundPosition: 'center',
         padding: '80px 24px',

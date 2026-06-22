@@ -1,5 +1,5 @@
 import React from 'react';
-import { Search, MapPin, DollarSign, RefreshCw, SlidersHorizontal } from 'lucide-react';
+import { Search, MapPin, RefreshCw, SlidersHorizontal } from 'lucide-react';
 
 export const FilterSidebar = ({ filters, onChange, onClear }) => {
   const handleInputChange = (e) => {
@@ -96,7 +96,7 @@ export const FilterSidebar = ({ filters, onChange, onClear }) => {
       {/* Price Range Fields */}
       <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
         <label className="form-label" style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
-          <DollarSign size={14} /> Price Range (Monthly)
+          Price Range (Monthly)
         </label>
         
         <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
@@ -106,7 +106,7 @@ export const FilterSidebar = ({ filters, onChange, onClear }) => {
               name="minPrice"
               value={filters.minPrice || ''}
               onChange={handleInputChange}
-              placeholder="Min ($)"
+              placeholder="Min (FCFA)"
               className="form-input"
               style={{ paddingLeft: '14px', fontSize: '0.85rem' }}
               min="0"
@@ -121,7 +121,7 @@ export const FilterSidebar = ({ filters, onChange, onClear }) => {
               name="maxPrice"
               value={filters.maxPrice || ''}
               onChange={handleInputChange}
-              placeholder="Max ($)"
+              placeholder="Max (FCFA)"
               className="form-input"
               style={{ paddingLeft: '14px', fontSize: '0.85rem' }}
               min="0"

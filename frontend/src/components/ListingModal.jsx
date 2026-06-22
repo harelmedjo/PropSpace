@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { X, Save, Image, MapPin, Building, DollarSign } from 'lucide-react';
+import { X, Save, Image, MapPin, Building } from 'lucide-react';
 
 export const ListingModal = ({ isOpen, onClose, onSave, property = null }) => {
   const [formData, setFormData] = useState({
@@ -217,7 +217,9 @@ export const ListingModal = ({ isOpen, onClose, onSave, property = null }) => {
           {/* Pricing & Property Type */}
           <div style={{ display: 'flex', gap: '16px', flexWrap: 'wrap' }}>
             <div className="form-group" style={{ flex: 1, minWidth: '200px' }}>
-              <label className="form-label">Monthly Price ($)</label>
+              <label className="form-label" style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
+                Monthly Price (FCFA)
+              </label>
               <div style={{ position: 'relative' }}>
                 <input 
                   type="number"

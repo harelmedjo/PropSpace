@@ -1,5 +1,5 @@
 import React from 'react';
-import { MapPin, DollarSign, Building, Edit2, Trash2 } from 'lucide-react';
+import { MapPin, Building, Edit2, Trash2 } from 'lucide-react';
 
 export const PropertyCard = ({ property, onEdit, onDelete, showActions = false, onClick }) => {
   const { title, price, location, type, imageUrls, author } = property;
@@ -7,14 +7,10 @@ export const PropertyCard = ({ property, onEdit, onDelete, showActions = false, 
   // Default image if none provided
   const mainImage = imageUrls && imageUrls.length > 0 
     ? imageUrls[0] 
-    : 'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=600&q=80';
+    : 'https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=600&q=80';
 
   const formatPrice = (amount) => {
-    return new Intl.NumberFormat('en-US', {
-      style: 'currency',
-      currency: 'USD',
-      maximumFractionDigits: 0
-    }).format(amount);
+    return `${Number(amount).toLocaleString('fr-FR', { maximumFractionDigits: 0 })} FCFA`;
   };
 
   const getTypeBadge = (pType) => {
@@ -44,7 +40,7 @@ export const PropertyCard = ({ property, onEdit, onDelete, showActions = false, 
       onMouseEnter={(e) => {
         e.currentTarget.style.transform = 'translateY(-6px)';
         e.currentTarget.style.borderColor = 'var(--primary)';
-        e.currentTarget.style.boxShadow = '0 12px 30px -5px rgba(139, 92, 246, 0.15)';
+        e.currentTarget.style.boxShadow = '0 12px 30px -5px rgba(34, 197, 94, 0.18)';
       }}
       onMouseLeave={(e) => {
         e.currentTarget.style.transform = 'translateY(0)';
@@ -70,7 +66,7 @@ export const PropertyCard = ({ property, onEdit, onDelete, showActions = false, 
           onMouseEnter={(e) => e.target.style.transform = 'scale(1.05)'}
           onMouseLeave={(e) => e.target.style.transform = 'scale(1)'}
           onError={(e) => {
-            e.target.src = 'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=600&q=80';
+            e.target.src = 'https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=600&q=80';
           }}
         />
         {/* Price Tag Overlay */}
@@ -87,10 +83,11 @@ export const PropertyCard = ({ property, onEdit, onDelete, showActions = false, 
           fontWeight: 700,
           color: 'var(--text-primary)',
           display: 'flex',
-          alignItems: 'center'
+          alignItems: 'center',
+          gap: '6px'
         }}>
-          <span style={{ fontSize: '0.85rem', color: '#10b981', marginRight: '2px' }}>$</span>
-          {Number(price).toLocaleString()}
+          <span style={{ fontSize: '0.75rem', color: '#a5f3fc', fontWeight: 600 }}>FCFA</span>
+          {Number(price).toLocaleString('fr-FR', { maximumFractionDigits: 0 })}
           <span style={{ fontSize: '0.7rem', color: 'var(--text-secondary)', marginLeft: '4px', fontWeight: 500 }}>/mo</span>
         </div>
 
